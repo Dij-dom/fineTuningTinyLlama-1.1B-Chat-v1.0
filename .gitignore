@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face / Transformers
+*.bin
+*.safetensors
+pytorch_model*
+adapter_model*
+checkpoint-*
+
+# Training outputs
+tinyllama-support-lora/
+outputs/
+
+# OS
+.DS_Store
+
+# Virtual env
+.venv/
+env/
